@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>civic. | Student Council Election 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏛%3C/text%3E%3C/svg%3E">
+<style>
+:root{--navy:#0b3a66;--blue:#1d6fb8;--teal:#6dbfb0;--green:#1f7a6a;--ink:#0b2239;--bg:#eaf3fb;--mut:#566a7f;--bd:#d9e6f1;--red:#c0392b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1px solid #c4d4e3;border-radius:9px;background:#fff}
+:focus-visible{outline:2px solid #4aa3e2;outline-offset:2px}
+a{color:inherit}
+.skip{position:absolute;left:-999px;background:var(--teal);padding:10px 16px;z-index:99;font-weight:700}.skip:focus{left:8px;top:8px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--bd);box-shadow:0 2px 12px #0b3a660d}
+.bar{max-width:1000px;margin:auto;display:flex;align-items:center;gap:4px;padding:10px 20px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.5px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--navy),var(--blue));display:grid;place-items:center;font-style:normal;font-size:15px}
+.logo b{color:var(--green)}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:14px;font-weight:600;color:#3b5168;padding:8px 11px;border-radius:8px}nav a:hover,nav a.on{background:#e3eef9;color:var(--navy)}
+.sz button{width:30px;height:30px;border-radius:6px;font-size:13px;font-weight:700;background:#e3eef9;color:var(--navy);margin-left:3px}
+.btn{display:inline-block;padding:11px 20px;border-radius:9px;font-weight:700;font-size:14px;background:var(--blue);color:#fff;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0f4c8144}.btn.g{background:var(--teal);color:var(--ink)}.btn.o{background:#fff;color:var(--navy);border:1px solid var(--bd)}.btn.r{background:var(--red)}.btn:disabled{opacity:.45;pointer-events:none}
+.pg{display:none;padding:46px max(20px,calc((100% - 1000px)/2));min-height:70vh;animation:in .35s}.pg.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+#home{padding:0}
+.hero{background:radial-gradient(circle at 88% 0,#3fbf9f42,transparent 42%),linear-gradient(135deg,#0a2f57,#14558f);color:#fff}
+.hin{max-width:1000px;margin:auto;padding:60px 20px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.eye{font-size:11px;letter-spacing:1.5px;font-weight:700;text-transform:uppercase;color:#a9d8d0}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.02;letter-spacing:-2.5px;margin:14px 0}h1 em{color:var(--teal);font-style:normal}
+.hero p{color:#cfe0ee;max-width:420px;margin-bottom:22px}
+.hero svg{width:100%;height:auto}
+.tc{background:#ffffff1a;border:1px solid #ffffff30;border-radius:14px;padding:16px;margin-top:22px;max-width:380px}
+.tc small{font-size:10px;letter-spacing:1.4px;font-weight:700;text-transform:uppercase;color:#b6c9d6}
+.cd{display:flex;gap:16px;margin-top:6px}.cd div{font-size:30px;font-weight:800;line-height:1.1}.cd span{display:block;font-size:11px;font-weight:600;color:#a9bccb}
+.sec{padding:46px max(20px,calc((100% - 1000px)/2));background:#e2f4ee}
+h2{font-size:30px;letter-spacing:-1px;color:var(--navy)}.sub{color:var(--mut);font-size:14px;margin:4px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:16px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:22px;box-shadow:0 3px 12px #0b3a6610;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 28px #0b3a661f}.card h3{color:var(--navy);margin-bottom:4px}.card p{color:var(--mut);font-size:14px}
+.n{width:36px;height:36px;border-radius:50%;background:#d8ecf8;color:var(--blue);display:grid;place-items:center;font-weight:800;margin-bottom:10px}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:26px;font-weight:800;margin-bottom:10px}
+.tag{font-size:12px;font-weight:700;color:var(--green)}
+.mine{border:2px solid var(--teal);background:#f1fbf8}
+.row{margin:18px 0}.row .t{display:flex;justify-content:space-between;font-weight:700;font-size:14px}
+.rb{height:14px;background:#dde9f3;border-radius:14px;overflow:hidden;margin-top:6px}.rb i{display:block;height:100%;width:0;border-radius:14px;transition:width 1s}
+.st{text-align:center}.st b{display:block;font-size:28px;color:var(--navy)}.st span{font-size:12px;color:var(--mut)}
+label{display:block;font-weight:700;font-size:13px;margin:12px 0 5px}
+.er{display:block;color:var(--red);font-size:12.5px;min-height:18px}.bad{border-color:var(--red)}
+.mo{position:fixed;inset:0;background:#0b223988;z-index:60;display:none;place-items:center;padding:16px}.mo.show{display:grid}
+.md{background:#fff;border-radius:16px;max-width:420px;width:100%;padding:24px;animation:in .25s}
+.x{float:right;font-size:22px;color:var(--mut)}
+.note{padding:12px 14px;border-left:4px solid var(--blue);background:#dcecf9;border-radius:6px;margin-bottom:14px;font-size:14px}.note.ok{border-color:var(--green);background:#dcf3ec}
+.pill{font-size:12px;font-weight:700;color:var(--green)}.pill.off{color:var(--red)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.tb{width:100%;border-collapse:collapse;font-size:14px}.tb td,.tb th{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:middle}.tb input{min-width:130px}.sm{padding:6px 10px;font-size:12px}
+.hid{display:none!important}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,100px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;transition:.35s;z-index:90;font-size:14px;max-width:92%;text-align:center}#toast.show{transform:translate(-50%,0)}
+footer{background:#fff;border-top:3px solid var(--red);padding:28px max(20px,calc((100% - 1000px)/2)) 16px;font-size:14px;color:var(--mut)}
+.fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+footer h4{color:var(--navy);margin-bottom:6px}footer h4::after{content:"";display:block;width:26px;height:3px;background:var(--red);border-radius:3px;margin-top:4px}
+footer a{display:block;text-decoration:none;color:var(--blue);padding:2px 0}footer a:hover{color:var(--red)}
+.cp{text-align:center;font-size:12.5px;margin-top:18px;padding-top:12px;border-top:1px solid var(--bd)}
+@media(max-width:760px){.hin{grid-template-columns:1fr;text-align:center}.hero p,.tc{margin-left:auto;margin-right:auto}.hero svg{max-width:260px;margin:auto}.cd{justify-content:center}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to main content</a>
+<header><div class="bar">
+  <a class="logo" href="#home"><i>🏛</i>civic<b>.</b></a>
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#vote">Vote</a><a href="#results">Results</a><a href="#contact">Contact</a><a href="#admin" id="navadm" class="hid">Admin</a></nav>
+  <span class="sz"><button id="fm" aria-label="Smaller text">A-</button><button id="fp" aria-label="Larger text">A+</button></span>
+  <button class="btn s" id="ubtn" style="padding:8px 14px;margin-left:6px">Sign in</button>
+</div></header>
+
+<main id="main" tabindex="-1">
+<section id="home" class="pg">
+  <div class="hero"><div class="hin">
+    <div>
+      <div class="eye">Live election | Student Council 2026</div>
+      <h1>Make your voice <em>count.</em></h1>
+      <p>A simple, secure way to shape the future of your campus. Every choice moves us forward.</p>
+      <a class="btn g" href="#vote">Cast your vote →</a> <a class="btn" href="#about" style="background:#ffffff22">Learn more</a>
+      <div class="tc"><small>Time left to participate</small><div class="cd" id="cd"></div></div>
+    </div>
+    <svg viewBox="0 0 320 240" role="img" aria-label="Ballot box illustration"><rect x="60" y="100" width="200" height="120" rx="14" fill="#6dbfb0"/><rect x="60" y="100" width="200" height="30" rx="10" fill="#1d6fb8"/><rect x="125" y="112" width="70" height="8" rx="4" fill="#0b3a66"/><g transform="translate(110 20) rotate(-8 50 40)"><rect width="100" height="76" rx="8" fill="#fff"/><rect x="14" y="14" width="40" height="7" rx="3" fill="#cbd5e1"/><rect x="14" y="30" width="60" height="7" rx="3" fill="#cbd5e1"/><path d="M18 54l10 10 24-24" stroke="#15803d" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+  </div></div>
+  <div class="sec">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><div class="n">1</div><h3>Sign in</h3><p>Use your student details to sign in.</p></div>
+      <div class="card"><div class="n">2</div><h3>Choose</h3><p>Read each platform and pick a candidate.</p></div>
+      <div class="card"><div class="n">3</div><h3>Confirm</h3><p>One vote per student, confirmed before it counts.</p></div>
+      <div class="card"><div class="n">4</div><h3>Follow</h3><p>Watch the live results page.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="pg" style="background:#e4f0fa">
+  <h2>About civic.</h2><p class="sub">CS306 Workshop · Mini Project Website</p>
+  <div class="grid">
+    <div class="card"><h3>Mission</h3><p>Show how a transparent, organised campus election can run online, from sign-in to live results.</p></div>
+    <div class="card"><h3>Technologies</h3><p>HTML5, CSS3, JavaScript (validation, saved data) and Vercel serverless functions with an Upstash Redis database.</p></div>
+    <div class="card"><h3>Team</h3><p>Team Member 1<br>Team Member 2<br>Dept. of Computer Science and Engineering</p></div>
+  </div>
+  <div class="note" style="margin-top:20px">Votes, accounts and messages are stored securely on the server. One vote per student is enforced.</div>
+</section>
+
+<section id="vote" class="pg" style="background:#e4f0fa">
+  <h2>Choose your candidate</h2><p class="sub">Review each platform, then make the choice that feels right for you.</p>
+  <div id="vs" class="note"></div>
+  <div class="grid" id="cl"></div>
+</section>
+
+<section id="results" class="pg" style="background:#e2f4ee">
+  <h2>Election results</h2><p class="sub">Updates instantly when a vote is cast. <span class="pill" id="ps"></span></p>
+  <div class="grid" id="stats"></div>
+  <div class="card" style="margin-top:18px" id="bars"></div>
+  <div class="card hid" id="adm" style="margin-top:18px"><h3>Admin controls</h3><p style="margin-bottom:12px">Manage this election.</p><button class="btn" id="tg"></button> <button class="btn r" id="rs">Reset votes</button><h3 style="margin-top:20px">Contact messages</h3><div id="msgs" style="margin-top:8px"></div></div>
+</section>
+
+<section id="contact" class="pg" style="background:#e4f0fa">
+  <h2>Contact us</h2><p class="sub">Questions about the election? Send us a message.</p>
+  <form class="card" id="cf" novalidate style="max-width:520px">
+    <label for="cn">Name</label><input id="cn" name="name" autocomplete="name"><span class="er"></span>
+    <label for="ce">Email</label><input id="ce" name="email" type="email" autocomplete="email"><span class="er"></span>
+    <label for="cm">Message</label><textarea id="cm" name="message" rows="4"></textarea><span class="er"></span>
+    <input class="hp" id="cw" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" id="cb" type="submit" style="margin-top:8px">Send message</button>
+  </form>
+</section>
+<section id="admin" class="pg" style="background:#e4f0fa"><h2>Admin dashboard</h2><p class="sub">View and edit everything about this election.</p><div id="ab"><div class="note">Sign in as Admin to use the dashboard.</div></div></section>
+</main>
+
+<footer>
+  <div class="fc">
+    <div><h4>civic.</h4><p>Better decisions begin with participation.</p></div>
+    <div><h4>Pages</h4><a href="#home">Home</a><a href="#about">About</a><a href="#vote">Vote</a><a href="#results">Results</a></div>
+    <div><h4>Contact</h4><a href="mailto:contact@civic.edu">contact@civic.edu</a><a href="#contact" style="color:var(--red);font-weight:700">Contact us</a></div>
+  </div>
+  <p class="cp">CS306 Mini Project 2026</p>
+</footer>
+
+<div class="mo" id="mo"><div class="md" id="md" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status"></div>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const COL=["#1d6fb8","#2a9d8a","#3b82c4"];
+let D=null,cur="home";
+const S={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+async function api(a,body){
+  const r=await fetch("/api/"+a,body===undefined?{}:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+  const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||"Something went wrong.");return j}
+async function load(){try{D=await api("state")}catch(e){toast(e.message)}paint()}
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),3200)}
+function modal(h){$("#md").innerHTML=h;$("#mo").classList.add("show");const f=$("#md select,#md input");if(f)f.focus()}
+const closeM=()=>$("#mo").classList.remove("show");
+$("#mo").onclick=e=>{if(e.target.id==="mo"||e.target.closest(".x"))closeM()};
+addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+
+/* pages */
+const PG=["home","about","vote","results","contact","admin"];
+function route(){let p=location.hash.slice(1);if(!PG.includes(p))p="home";cur=p;
+  $$(".pg").forEach(x=>x.classList.toggle("on",x.id===p));$$("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+p));
+  document.title=p[0].toUpperCase()+p.slice(1)+" | civic.";scrollTo(0,0);paint();if(p==="vote"||p==="results")load();if(p==="admin")loadDash()}
+addEventListener("hashchange",route);
+
+/* text size */
+let fs=S.get("cl_fs",1);const zoom=d=>{fs=Math.min(1.4,Math.max(.85,+(fs+d).toFixed(2)));document.body.style.zoom=fs;S.set("cl_fs",fs)};
+$("#fm").onclick=()=>zoom(-.1);$("#fp").onclick=()=>zoom(.1);document.body.style.zoom=fs;
+
+/* sign in / register */
+function authM(mode="login"){
+  const reg=mode==="register";
+  modal(`<button class="x" aria-label="Close">×</button><h3>${reg?"Create account":"Sign in"}</h3><p class="sub">${reg?"Register once with your student ID or email.":"Welcome back."}</p>
+  <form id="af" novalidate><label for="ar">I am a</label><select id="ar"><option value="student">Student</option><option value="admin">Admin</option></select>
+  <div id="fn" class="${reg?"":"hid"}"><label for="an">Full name</label><input id="an" autocomplete="name"></div>
+  <div id="fi"><label for="ai">Student ID or email</label><input id="ai" autocomplete="username"></div>
+  <label for="ap" id="apl">Password (min 6)</label><input id="ap" type="password" autocomplete="${reg?"new-password":"current-password"}"><div id="fo" class="hid"><label for="ao">Authenticator code (only if enabled)</label><input id="ao" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></div><span class="er" id="ae" role="alert"></span>
+  <button class="btn" id="asub" style="width:100%;margin-top:6px">${reg?"Create account":"Sign in"}</button></form>
+  <p style="text-align:center;margin-top:12px;font-size:14px"><button class="tag" id="asw" type="button">${reg?"Already registered? Sign in":"New student? Create an account"}</button></p>`);
+  $("#ar").onchange=()=>{const a=$("#ar").value==="admin";$("#fo").classList.toggle("hid",!a);$("#fi").classList.toggle("hid",a);$("#fn").classList.toggle("hid",a||!reg);$("#apl").textContent=a?"Admin code":"Password (min 6)"};
+  $("#asw").onclick=()=>authM(reg?"login":"register");
+  $("#af").onsubmit=async e=>{e.preventDefault();
+    const role=$("#ar").value,er=$("#ae"),name=$("#an").value.trim(),id=$("#ai").value.trim(),password=$("#ap").value;
+    if(role==="student"){
+      if(reg&&name.length<2)return er.textContent="Enter your full name.";
+      if(id.length<3)return er.textContent="Enter a valid ID or email (min 3 characters).";
+      if(password.length<6)return er.textContent="Password must be at least 6 characters."}
+    else if(!password)return er.textContent="Enter the admin code.";
+    const bt=$("#asub");bt.disabled=true;er.textContent="";
+    try{const j=await api(role==="student"&&reg?"register":"login",{role,name,id,password,otp:$("#ao").value.trim()});closeM();toast("Welcome, "+j.name.split(" ")[0]+"!");await load()}
+    catch(x){er.textContent=x.message;bt.disabled=false}}
+}
+$("#ubtn").onclick=async()=>{if(!D||!D.me)return authM();try{await api("logout",{})}catch{}toast("Signed out.");DA=null;$("#ab").innerHTML='<div class="note">Sign in as Admin to use the dashboard.</div>';load()};
+
+/* voting */
+function castV(id){
+  if(!D.open)return toast("Polls are closed.");
+  if(!D.me)return authM();
+  if(D.me.role!=="student")return toast("Only students can vote.");
+  if(D.myVote)return toast("You have already voted.");
+  const x=D.cands.find(c=>c.id===id);
+  modal(`<button class="x" aria-label="Close">×</button><h3>Confirm your vote</h3><p class="sub" style="margin:8px 0 16px">You are voting for <b>${esc(x.n)}</b>. This cannot be changed.</p><button class="btn" id="ok">Yes, cast my vote</button> <button class="btn o" id="no">Cancel</button>`);
+  $("#no").onclick=closeM;
+  $("#ok").onclick=async()=>{$("#ok").disabled=true;try{await api("vote",{candidate:id});toast("Vote recorded. Thank you!");location.hash="results"}catch(e){toast(e.message)}closeM();load()}
+}
+function cands(){
+  const mine=D.myVote,vs=$("#vs");
+  vs.className="note"+(mine?" ok":"");
+  vs.textContent=!D.me?"Please sign in as a student to vote.":D.me.role!=="student"?"Admins can view candidates but cannot vote.":mine?"Your vote is recorded. Thank you!":"Signed in as "+D.me.name+". Choose a candidate.";
+  $("#cl").innerHTML=D.cands.map((x,i)=>`<article class="card ${mine===x.id?"mine":""}"><div class="av" style="background:${COL[i%3]}">${esc(x.n[0])}</div><h3>${esc(x.n)}</h3><div class="tag">${esc(x.t)}</div><p style="margin:6px 0 12px">${esc(x.p)}</p><button class="btn" data-c="${x.id}" ${D.open&&!mine?"":"disabled"}>${mine===x.id?"✓ Your vote":"Vote"}</button></article>`).join("");
+  $$("[data-c]").forEach(b=>b.onclick=()=>castV(+b.dataset.c));
+}
+
+/* results + admin */
+async function msgs(){
+  try{const j=await api("messages",{});$("#msgs").innerHTML=j.messages.length?j.messages.map(m=>`<div class="note"><b>${esc(m.name)}</b> (${esc(m.email)}) · ${new Date(m.at).toLocaleString()}<br>${esc(m.message)}</div>`).join(""):"<p>No messages yet.</p>"}catch{}}
+function results(){
+  const c=D.counts,tot=D.total,ns=D.students,mx=Math.max(0,...Object.values(c));
+  $("#stats").innerHTML=`<div class="card st"><b>${tot}</b><span>Votes cast</span></div><div class="card st"><b>${ns}</b><span>Registered students</span></div><div class="card st"><b>${ns?Math.round(tot/ns*100):0}%</b><span>Turnout</span></div>`;
+  $("#bars").innerHTML=D.cands.map((x,i)=>{const p=tot?Math.round(c[x.id]/tot*100):0;return`<div class="row"><div class="t"><span>${esc(x.n)}${tot&&c[x.id]===mx?" 🏆":""}</span><span>${c[x.id]} votes · ${p}%</span></div><div class="rb"><i data-w="${p}" style="background:${COL[i%3]}"></i></div></div>`}).join("");
+  requestAnimationFrame(()=>requestAnimationFrame(()=>$$(".rb i").forEach(i=>i.style.width=i.dataset.w+"%")));
+  const a=D.me&&D.me.role==="admin";$("#adm").classList.toggle("hid",!a);$("#tg").textContent=D.open?"Close polls":"Open polls";
+  $("#ps").textContent=D.open?"● Polls open":"● Polls closed";$("#ps").className="pill"+(D.open?"":" off");
+  if(a)msgs();
+}
+$("#tg").onclick=async()=>{try{const j=await api("admin",{do:"toggle"});toast("Polls "+(j.open?"opened":"closed")+".")}catch(e){toast(e.message)}load()};
+$("#rs").onclick=async()=>{if(confirm("Reset all votes?")){try{await api("admin",{do:"reset"});toast("Votes reset.")}catch(e){toast(e.message)}load()}};
+
+/* countdown */
+function tick(){if(!D)return;const ms=Math.max(0,D.end-Date.now()),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
+  $("#cd").innerHTML=[[d,"days"],[h,"hrs"],[m,"min"],[s,"sec"]].map(a=>`<div>${a[0]}<span>${a[1]}</span></div>`).join("")}
+
+/* contact form */
+$("#cf").onsubmit=async e=>{
+  e.preventDefault();let ok=true;
+  [["cn",v=>v.length>=2,"Enter your name."],["ce",v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v),"Enter a valid email address."],["cm",v=>v.length>=10,"Message must be at least 10 characters."]].forEach(([id,t,m])=>{
+    const el=$("#"+id),bad=!t(el.value.trim());el.classList.toggle("bad",bad);el.nextElementSibling.textContent=bad?m:"";if(bad)ok=false});
+  if(!ok)return;
+  const b=$("#cb"),f=e.target;b.disabled=true;b.textContent="Sending...";
+  try{await api("contact",{name:$("#cn").value.trim(),email:$("#ce").value.trim(),message:$("#cm").value.trim(),website:$("#cw").value});toast("Message sent. Thank you!");f.reset()}
+  catch(x){toast(x.message)}
+  b.disabled=false;b.textContent="Send message";
+};
+
+/* admin dashboard */
+let DA=null,tab="Overview",CE=[];
+const TABS=["Overview","Candidates","Students","Approved IDs","Messages","Settings"];
+async function loadDash(){try{DA=await api("admin",{do:"dash"});CE=DA.cands.map(x=>({...x}));drawDash()}catch(e){DA=null;$("#ab").innerHTML=`<div class="note">${esc(e.message)} Please sign in as Admin.</div>`}}
+async function act(o,m){try{await api("admin",o);if(m)toast(m)}catch(e){toast(e.message)}await loadDash();load()}
+function drawDash(){
+  const nm=id=>(DA.cands.find(c=>c.id===id)||{}).n||"-",btn=(a,t,x="",c="")=>`<button class="btn ${c} sm" data-a="${a}" ${x}>${t}</button>`;
+  let h=`<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px">${TABS.map(t=>`<button class="btn ${t===tab?"":"o"}" data-a="tab" data-t="${t}" style="padding:8px 14px">${t}</button>`).join("")}</div><div class="card" style="overflow-x:auto">`;
+  if(tab==="Overview"&&D){h+=`<div class="grid" style="margin-top:0"><div class="st"><b>${D.total}</b><span>Votes cast</span></div><div class="st"><b>${DA.students.length}</b><span>Students</span></div><div class="st"><b>${D.open?"Open":"Closed"}</b><span>Polls</span></div><div class="st"><b>${DA.msgs.length}</b><span>Messages</span></div></div><table class="tb" style="margin-top:14px"><tr><th>Candidate</th><th>Votes</th></tr>${D.cands.map(c=>`<tr><td>${esc(c.n)}</td><td>${D.counts[c.id]||0}</td></tr>`).join("")}</table><p class="sub" style="margin-top:10px">Polls close: ${new Date(DA.end).toLocaleString()}</p>`}
+  else if(tab==="Candidates")h+=`<table class="tb"><tr><th>Name</th><th>Focus</th><th>Platform</th><th></th></tr>${CE.map((x,i)=>`<tr><td><input data-i="${i}" data-k="n" value="${esc(x.n)}"></td><td><input data-i="${i}" data-k="t" value="${esc(x.t)}"></td><td><input data-i="${i}" data-k="p" value="${esc(x.p)}"></td><td>${btn("cdel","✕",`data-i="${i}"`,"r")}</td></tr>`).join("")}</table><p class="sub" style="margin-top:10px">Removing a candidate also removes the votes they received. Max 12.</p><button class="btn o" data-a="cadd">+ Add candidate</button> <button class="btn" data-a="csave">Save candidates</button>`;
+  else if(tab==="Students")h+=DA.students.length?`<table class="tb"><tr><th>ID</th><th>Name</th><th>Voted for</th><th>Actions</th></tr>${DA.students.map(s=>`<tr><td>${esc(s.id)}</td><td>${esc(s.name)}</td><td>${s.vote?esc(nm(s.vote)):"-"}</td><td>${s.vote?btn("sclr","Clear vote",`data-id="${esc(s.id)}"`,"o")+" ":""}${btn("spw","Reset password",`data-id="${esc(s.id)}"`,"o")} ${btn("sdel","Delete",`data-id="${esc(s.id)}"`,"r")}</td></tr>`).join("")}</table>`:"<p>No students registered yet.</p>";
+  else if(tab==="Approved IDs")h+=`<p class="sub">One student ID or email per line. Only these can register. Leave empty to let anyone register.</p><textarea id="al" rows="8">${esc(DA.allow.join("\n"))}</textarea><p style="margin-top:10px"><button class="btn" data-a="asave">Save approved list</button></p>`;
+  else if(tab==="Messages")h+=(DA.msgs.length?DA.msgs.map(m=>`<div class="note"><b>${esc(m.name)}</b> (${esc(m.email)}) · ${new Date(m.at).toLocaleString()}<br>${esc(m.message)}</div>`).join("")+btn("mclr","Delete all messages","","r"):"<p>No messages yet.</p>");
+  else if(tab==="Settings"){const d=new Date(DA.end-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,16);h+=`<label for="en">Polls close at</label><input id="en" type="datetime-local" value="${d}" style="max-width:260px"><p style="margin:10px 0"><button class="btn" data-a="esave">Save deadline</button> <button class="btn o" data-a="tog">${DA.open?"Close polls now":"Open polls"}</button> <button class="btn r" data-a="rst">Reset all votes</button></p><p class="sub">Two-step admin login: ${DA.totp?"ON":"OFF (set ADMIN_TOTP_SECRET in Vercel to enable)"}</p>`}
+  $("#ab").innerHTML=h+"</div>"}
+const H={tab:d=>{tab=d.t;drawDash()},cadd:()=>{if(CE.length<12){CE.push({n:"",t:"",p:""});drawDash()}},cdel:d=>{CE.splice(+d.i,1);drawDash()},
+  csave:()=>act({do:"cands",cands:CE},"Candidates saved."),
+  sclr:d=>confirm("Clear this student's vote?")&&act({do:"clearVote",id:d.id},"Vote cleared."),
+  spw:d=>{const p=prompt("New password for "+d.id+" (min 6):");if(p)act({do:"resetPw",id:d.id,password:p},"Password changed.")},
+  sdel:d=>confirm("Delete this student and their vote?")&&act({do:"delStudent",id:d.id},"Student deleted."),
+  asave:()=>act({do:"allow",list:$("#al").value},"Approved list saved."),
+  mclr:()=>confirm("Delete all messages?")&&act({do:"clearMsgs"},"Messages deleted."),
+  esave:()=>{const t=new Date($("#en").value).getTime();if(!t)return toast("Pick a valid date.");act({do:"setEnd",end:t},"Deadline saved.")},
+  tog:()=>act({do:"toggle"},"Done."),rst:()=>confirm("Reset all votes?")&&act({do:"reset"},"Votes reset.")};
+$("#ab").onclick=e=>{const b=e.target.closest("[data-a]");if(b)H[b.dataset.a](b.dataset)};
+$("#ab").oninput=e=>{const t=e.target;if(t.dataset.k)CE[+t.dataset.i][t.dataset.k]=t.value};
+
+function paint(){
+  $("#ubtn").textContent=D&&D.me?"Sign out ("+D.me.name.split(" ")[0]+")":"Sign in";
+  if(!D)return;const ad=D.me&&D.me.role==="admin";$("#navadm").classList.toggle("hid",!ad);if(cur==="admin"&&ad&&!DA)loadDash();cands();results();tick()}
+setInterval(tick,1000);
+setInterval(()=>{if(!document.hidden&&(cur==="results"||cur==="vote"))load()},15000);
+route();load();
+</script>
+</body>
+</html>
